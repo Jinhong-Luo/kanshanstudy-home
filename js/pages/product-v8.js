@@ -217,6 +217,5 @@ window.SitePages.home = function () {
     requestAnimationFrame(() => page.querySelectorAll('.v5-rv').forEach((el) => io.observe(el)));
   }
   window.addEventListener('hashchange', function off() { window.removeEventListener('scroll', onScroll); window.removeEventListener('hashchange', off); });
-  if (!Store.isReturning() && window.SiteIntro && !window.SiteIntro.seen()) setTimeout(() => window.SiteIntro.open(), 0);
   return page;
 };
